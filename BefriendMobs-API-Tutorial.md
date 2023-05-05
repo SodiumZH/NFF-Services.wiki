@@ -42,7 +42,7 @@ A procedure to befriend a mob, i.e. convert a befriendable mob into the correspo
 
 1. Create a mob class (anything extends `LivingEntity`; `Monster` or `Animal` recommended) and **implement `IBefriendedMob` interface**. Register its entity type, client renderer, attributes, etc. (Similar as creating any other mob classes.)
 
-2. Copy-paste the code in a template class in `net.sodiumstudio.template`. The comments in the template code will tell you how to implement the methods as minimal.
+2. Copy-paste the code in a template class in `net.sodiumstudio.befriendmobs.template`. The comments in the template code will tell you how to implement the methods as minimal.
 
 3. (Optional if you need GUI) Create the inventory menu. Inventory menu is for adding the mob's inventory into the GUI. Inventory menu for befriended mob **inherits `BefriendInventoryMenu` class**. In this class you need to override `addMenuSlots` method for the inventory of your mob. 
 
