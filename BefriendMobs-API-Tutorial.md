@@ -40,7 +40,7 @@ A procedure to befriend a mob, i.e. convert a befriendable mob into the correspo
 
 ## Create a minimal befriended mob class
 
-1. Create a mob class (anything extends `LivingEntity`; `Monster` or `Animal` recommended) and **implement `IBefriendedMob` interface**. Register its entity type, client renderer, attributes, etc. (Similar as creating any other mob classes.)
+1. Create a mob class (anything extends `Mob`; `Monster` or `Animal` recommended) and **implement `IBefriendedMob` interface**. Register its entity type, client renderer, attributes, etc. (Similar as creating any other mob classes.)
 
 2. Copy-paste the code in a template class in `net.sodiumstudio.befriendmobs.template`. The comments in the template code will tell you how to implement the methods as minimal.
 
