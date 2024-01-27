@@ -6,4 +6,4 @@ If you get a crash before seeing the game window ("launching crash" below), try:
 
 **Note: jar files can be packed and unpacked like .zip files. To pack things into .jar, simply pack them into a zip and manually change the extension name to jar.**
 
-If the methods still doesn't fix it, please report issues and upload debug.log, latest.log and if possible, launcher logs.
+If the methods still don't fix it, please report issues and upload debug.log, latest.log and if possible, launcher logs.
