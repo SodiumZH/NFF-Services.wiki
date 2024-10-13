@@ -1,1 +1,1 @@
-Welcome to the Befriend-Mobs wiki!
+Welcome to the NFF Services wiki!
